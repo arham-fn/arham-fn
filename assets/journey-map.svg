@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 285" width="100%" role="img" aria-label="CS Journey Map: Learning, Exploring, Building, Figured Out">
+  <defs>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Dark Frame -->
+  <rect x="6" y="6" width="988" height="273" rx="10" fill="#101418" stroke="#334155" stroke-width="2"/>
+
+  <!-- Top Header Strip -->
+  <text x="24" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="800" fill="#FFB000" letter-spacing="1.4">MEMORY_BANKS // HOW MY COMPUTER SCIENCE JOURNEY MOVES</text>
+  <text x="974" y="30" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#64748B">EVOLVING LOG · NOT A STATIC CHECKLIST</text>
+
+  <!-- Connecting Signal Bus Behind Windows -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M 244 152 L 266 152" stroke="#FFB000" stroke-opacity="0.6"/>
+    <path d="M 488 152 L 510 152" stroke="#2DD4BF" stroke-opacity="0.6"/>
+    <path d="M 732 152 L 754 152" stroke="#F2541B" stroke-opacity="0.6"/>
+    <!-- Animated Pulses -->
+    <circle cy="152" r="3.5" fill="#FFB000" filter="url(#softGlow)">
+      <animate attributeName="cx" values="244;266;244" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="152" r="3.5" fill="#2DD4BF" filter="url(#softGlow)">
+      <animate attributeName="cx" values="488;510;488" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="152" r="3.5" fill="#F2541B" filter="url(#softGlow)">
+      <animate attributeName="cx" values="732;754;732" dur="1.8s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- PANEL 1: LEARNING -->
+  <g transform="translate(22, 46)">
+    <rect x="0" y="0" width="222" height="214" rx="6" fill="#EAE3D2" stroke="#1A1814" stroke-width="2"/>
+    <rect x="4" y="4" width="214" height="24" rx="3" fill="#1E3FA0"/>
+    <circle cx="16" cy="16" r="4" fill="#C4F135">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="20" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#F7F3E8">01. LEARNING</text>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#1A1814">
+      <text x="12" y="48" font-weight="800" fill="#1E3FA0">Core CS &amp; Systems</text>
+      <text x="12" y="70">▸ OS Processes &amp; fork()</text>
+      <text x="12" y="90">▸ POSIX Threads (pthreads)</text>
+      <text x="12" y="110">▸ C++ OOP &amp; Memory</text>
+      <text x="12" y="130">▸ Computer Architecture</text>
+      <text x="12" y="150">▸ Databases &amp; Trade-offs</text>
+      <text x="12" y="170">▸ React Native (CSI-513)</text>
+    </g>
+    <rect x="12" y="186" width="198" height="18" rx="3" fill="#182026"/>
+    <text x="20" y="198" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#2DD4BF">UNDERSTANDING THE "WHY"</text>
+  </g>
+
+  <!-- PANEL 2: EXPLORING -->
+  <g transform="translate(266, 46)">
+    <rect x="0" y="0" width="222" height="214" rx="6" fill="#EAE3D2" stroke="#1A1814" stroke-width="2"/>
+    <rect x="4" y="4" width="214" height="24" rx="3" fill="#0F766E"/>
+    <circle cx="16" cy="16" r="4" fill="#FFB000">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="20" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#F7F3E8">02. EXPLORING</text>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#1A1814">
+      <text x="12" y="48" font-weight="800" fill="#0F766E">Outside Syllabus</text>
+      <text x="12" y="70">▸ AI &amp; LLM Internals</text>
+      <text x="12" y="90">▸ Creative Coding (OGL)</text>
+      <text x="12" y="110">▸ Linux Workflows &amp; CLI</text>
+      <text x="12" y="130">▸ Offline-First Mobile</text>
+      <text x="12" y="150">▸ System Design Patterns</text>
+      <text x="12" y="170">▸ 142-Topic Tech Atlas</text>
+    </g>
+    <rect x="12" y="186" width="198" height="18" rx="3" fill="#182026"/>
+    <text x="20" y="198" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#FFB000">CURIOSITY OVER HYPE</text>
+  </g>
+
+  <!-- PANEL 3: BUILDING -->
+  <g transform="translate(510, 46)">
+    <rect x="0" y="0" width="222" height="214" rx="6" fill="#EAE3D2" stroke="#1A1814" stroke-width="2"/>
+    <rect x="4" y="4" width="214" height="24" rx="3" fill="#B45309"/>
+    <circle cx="16" cy="16" r="4" fill="#F7F3E8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="20" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#F7F3E8">03. BUILDING</text>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#1A1814">
+      <text x="12" y="48" font-weight="800" fill="#B45309">Real Code &amp; Labs</text>
+      <text x="12" y="70">▸ Tech Atlas (React 19)</text>
+      <text x="12" y="90">▸ Beige Box OS (Next.js)</text>
+      <text x="12" y="110">▸ Campus Cafe (Expo RN)</text>
+      <text x="12" y="130">▸ C/C++ Process Demos</text>
+      <text x="12" y="150">▸ Automated GitHub SVGs</text>
+      <text x="12" y="170">▸ Hardware Diagnostics</text>
+    </g>
+    <rect x="12" y="186" width="198" height="18" rx="3" fill="#182026"/>
+    <text x="20" y="198" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#C4F135">SHIPPING TO LEARN</text>
+  </g>
+
+  <!-- PANEL 4: FIGURED OUT -->
+  <g transform="translate(754, 46)">
+    <rect x="0" y="0" width="224" height="214" rx="6" fill="#EAE3D2" stroke="#1A1814" stroke-width="2"/>
+    <rect x="4" y="4" width="216" height="24" rx="3" fill="#F2541B"/>
+    <circle cx="16" cy="16" r="4" fill="#FEF08A">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="27" y="20" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#F7F3E8">04. FIGURED OUT</text>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#1A1814">
+      <text x="12" y="48" font-weight="800" fill="#C2410C">Bench &amp; Code Lessons</text>
+      <text x="12" y="70">▸ Black screen != dead CPU</text>
+      <text x="12" y="90">  (check oxidized RAM)</text>
+      <text x="12" y="112">▸ powercfg finds ghost</text>
+      <text x="12" y="130">  audio battery drains</text>
+      <text x="12" y="152">▸ Outage design: cache</text>
+      <text x="12" y="170">  menus, strict orders</text>
+    </g>
+    <rect x="12" y="186" width="200" height="18" rx="3" fill="#182026"/>
+    <text x="20" y="198" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#FB923C">DEBUGGING IS READING</text>
+  </g>
+</svg>

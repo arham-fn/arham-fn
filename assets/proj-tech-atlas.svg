@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" width="100%" role="img" aria-label="Exhibit 01: Tech Atlas 2026">
+  <rect x="4" y="4" width="952" height="167" rx="8" fill="#101418" stroke="#2DD4BF" stroke-width="2"/>
+  <rect x="4" y="4" width="952" height="28" rx="8" fill="#0F766E"/>
+  <rect x="4" y="20" width="952" height="12" fill="#0F766E"/>
+  <text x="18" y="22" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" fill="#F8FAFC">EXHIBIT_01 // PERSONAL-TECH-JOURNEY-TRACKER (TECH ATLAS)</text>
+  <text x="942" y="22" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#C4F135">LIVE ON VERCEL ↗</text>
+
+  <!-- Left: Animated Radar / Compass Visual -->
+  <g transform="translate(88, 102)">
+    <circle r="48" fill="#0B1115" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle r="32" fill="none" stroke="#2DD4BF" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+    <circle r="16" fill="none" stroke="#FFB000" stroke-opacity="0.4"/>
+    <line x1="-48" y1="0" x2="48" y2="0" stroke="#2DD4BF" stroke-opacity="0.2"/>
+    <line x1="0" y1="-48" x2="0" y2="48" stroke="#2DD4BF" stroke-opacity="0.2"/>
+    <!-- Sweeping Radar Arm -->
+    <line x1="0" y1="0" x2="0" y2="-44" stroke="#C4F135" stroke-width="2.5" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="18" cy="-20" r="3.5" fill="#FFB000">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-22" cy="14" r="3" fill="#2DD4BF">
+      <animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Center: Title & Real Specs -->
+  <g transform="translate(160, 58)">
+    <text x="0" y="18" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="900" fill="#EAE3D2">Tech Atlas — CS Exploration Cockpit</text>
+    <text x="0" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">Turns a 142-topic CSV across 10 CS domains into an interactive study OS.</text>
+    <text x="0" y="64" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#FFB000">"Downloading a tool is not the same as understanding it."</text>
+
+    <!-- Stack Chips -->
+    <g transform="translate(0, 78)" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+      <rect x="0" y="0" width="84" height="22" rx="4" fill="#18222B" stroke="#2DD4BF"/><text x="11" y="15" fill="#2DD4BF">React 19</text>
+      <rect x="92" y="0" width="94" height="22" rx="4" fill="#18222B" stroke="#2DD4BF"/><text x="102" y="15" fill="#EAE3D2">TypeScript</text>
+      <rect x="194" y="0" width="60" height="22" rx="4" fill="#18222B" stroke="#2DD4BF"/><text x="206" y="15" fill="#EAE3D2">Vite</text>
+      <rect x="262" y="0" width="112" height="22" rx="4" fill="#18222B" stroke="#FFB000"/><text x="272" y="15" fill="#FFB000">SheetJS xlsx</text>
+      <rect x="382" y="0" width="118" height="22" rx="4" fill="#18222B" stroke="#C4F135"/><text x="392" y="15" fill="#C4F135">142 Topics / 10</text>
+    </g>
+  </g>
+
+  <!-- Right: Animated Mini Domain Bars -->
+  <g transform="translate(730, 52)">
+    <rect x="0" y="0" width="206" height="104" rx="6" fill="#0B1115" stroke="#334155"/>
+    <text x="12" y="18" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#64748B">ATLAS_DOMAINS (STAGE 1)</text>
+    <g transform="translate(12, 30)" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#CBD5E1">
+      <text x="0" y="10">FOUNDATIONS</text>
+      <rect x="82" y="2" width="100" height="8" rx="2" fill="#1E293B"/>
+      <rect x="82" y="2" width="72" height="8" rx="2" fill="#2DD4BF">
+        <animate attributeName="width" values="55;82;55" dur="4s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="0" y="28">WEB DEV</text>
+      <rect x="82" y="20" width="100" height="8" rx="2" fill="#1E293B"/>
+      <rect x="82" y="20" width="64" height="8" rx="2" fill="#FFB000">
+        <animate attributeName="width" values="48;76;48" dur="4.6s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="0" y="46">DATABASES</text>
+      <rect x="82" y="38" width="100" height="8" rx="2" fill="#1E293B"/>
+      <rect x="82" y="38" width="52" height="8" rx="2" fill="#C4F135">
+        <animate attributeName="width" values="40;68;40" dur="5.2s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="0" y="64">SYSTEMS/OS</text>
+      <rect x="82" y="56" width="100" height="8" rx="2" fill="#1E293B"/>
+      <rect x="82" y="56" width="44" height="8" rx="2" fill="#F2541B">
+        <animate attributeName="width" values="32;60;32" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>

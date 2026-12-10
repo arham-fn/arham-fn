@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" width="100%" role="img" aria-label="Exhibit 02: Beige Box OS Portfolio">
+  <rect x="4" y="4" width="952" height="167" rx="8" fill="#EAE3D2" stroke="#1A1814" stroke-width="2.5"/>
+  <rect x="4" y="4" width="952" height="28" rx="8" fill="#1E3FA0"/>
+  <rect x="4" y="20" width="952" height="12" fill="#1E3FA0"/>
+  <text x="18" y="22" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" fill="#F7F3E8">EXHIBIT_02 // PROTFOLIO (ARHAM-OS v1998 — BEIGE BOX OS)</text>
+  <text x="942" y="22" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FEF08A">LIVE ON VERCEL ↗</text>
+
+  <!-- Left: Animated Beige Tower PC Illustration -->
+  <g transform="translate(36, 44)">
+    <!-- PC Tower Case -->
+    <rect x="0" y="0" width="94" height="114" rx="5" fill="#D8D2BE" stroke="#1A1814" stroke-width="2"/>
+    <rect x="8" y="8" width="78" height="20" rx="2" fill="#C7BFA6" stroke="#8F8870"/>
+    <!-- Floppy Drive Slot -->
+    <rect x="14" y="15" width="46" height="4" fill="#1A1814"/>
+    <rect x="64" y="14" width="14" height="6" fill="#8F8870"/>
+    <!-- CD-ROM Drive -->
+    <rect x="8" y="34" width="78" height="16" rx="2" fill="#C7BFA6" stroke="#8F8870"/>
+    <circle cx="76" cy="42" r="2.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Power Button & Orange LED -->
+    <circle cx="24" cy="68" r="7" fill="#F2541B" stroke="#1A1814" stroke-width="1.5"/>
+    <rect x="42" y="64" width="38" height="8" rx="2" fill="#101418"/>
+    <rect x="44" y="66" width="14" height="4" fill="#FFB000">
+      <animate attributeName="width" values="6;34;6" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Bottom Air Intake Louvers -->
+    <g stroke="#8F8870" stroke-width="2">
+      <line x1="12" y1="88" x2="82" y2="88"/>
+      <line x1="12" y1="95" x2="82" y2="95"/>
+      <line x1="12" y1="102" x2="82" y2="102"/>
+    </g>
+  </g>
+
+  <!-- Center: Title & Specs -->
+  <g transform="translate(154, 56)">
+    <text x="0" y="18" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="900" fill="#1A1814">Beige Box OS — Interactive Retro PC</text>
+    <text x="0" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#334155">Late-90s desktop OS with POST fault, RAM re-seat drag-drop &amp; PCB canvas.</text>
+    <text x="0" y="64" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#B45309">Includes BIOS easter eggs, floppy cartridge bay, and repair tickets.</text>
+
+    <g transform="translate(0, 78)" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+      <rect x="0" y="0" width="96" height="22" rx="4" fill="#1A1814"/><text x="11" y="15" fill="#EAE3D2">Next.js 14</text>
+      <rect x="104" y="0" width="94" height="22" rx="4" fill="#1A1814"/><text x="115" y="15" fill="#2DD4BF">TypeScript</text>
+      <rect x="206" y="0" width="60" height="22" rx="4" fill="#F2541B"/><text x="219" y="15" fill="#FFF">GSAP</text>
+      <rect x="274" y="0" width="106" height="22" rx="4" fill="#1E3FA0"/><text x="284" y="15" fill="#FFF">OGL · Lenis</text>
+      <rect x="388" y="0" width="84" height="22" rx="4" fill="#1A1814"/><text x="399" y="15" fill="#FFB000">Zustand</text>
+    </g>
+  </g>
+
+  <!-- Right: Mini POST Screen -->
+  <g transform="translate(730, 48)">
+    <rect x="0" y="0" width="206" height="108" rx="6" fill="#0D1117" stroke="#1A1814" stroke-width="2"/>
+    <text x="12" y="20" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFB000">ARHAM-OS v1998</text>
+    <text x="12" y="38" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#2DD4BF">CPU: Curiosity @ 66MHz</text>
+    <text x="12" y="54" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#CBD5E1">RAM: 16MB SDRAM (8/8)</text>
+    <text x="12" y="70" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#C4F135">POST: OK</text>
+    <text x="12" y="92" font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#F2541B">C:\&gt; boot_universe.exe</text>
+    <rect x="150" y="82" width="7" height="12" fill="#FFB000">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

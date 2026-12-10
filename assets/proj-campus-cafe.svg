@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" width="100%" role="img" aria-label="Exhibit 03: Campus Cafe Mobile App and Database Decisions">
+  <rect x="4" y="4" width="952" height="167" rx="8" fill="#101418" stroke="#FFB000" stroke-width="2"/>
+  <rect x="4" y="4" width="952" height="28" rx="8" fill="#B45309"/>
+  <rect x="4" y="20" width="952" height="12" fill="#B45309"/>
+  <text x="18" y="22" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" fill="#F8FAFC">EXHIBIT_03 // CAMPUSCAFE (CSI-513 MOBILE APP + DB TRADE-OFFS)</text>
+  <text x="942" y="22" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#FEF08A">EXPO ROUTER + ARCHITECTURE</text>
+
+  <!-- Left: Wireframe Phone -->
+  <g transform="translate(46, 44)">
+    <rect x="0" y="0" width="74" height="114" rx="10" fill="#1E293B" stroke="#FFB000" stroke-width="2"/>
+    <rect x="24" y="6" width="26" height="4" rx="2" fill="#475569"/>
+    <rect x="6" y="16" width="62" height="86" rx="4" fill="#0B1115"/>
+    <text x="11" y="29" font-family="ui-monospace, Consolas, monospace" font-size="7.5" font-weight="800" fill="#FFB000">ARHAM CAFE</text>
+    <rect x="11" y="35" width="52" height="14" rx="2" fill="#1E293B"/>
+    <text x="14" y="45" font-family="ui-monospace, Consolas, monospace" font-size="6.5" fill="#EAE3D2">Zinger 350</text>
+    <rect x="11" y="53" width="52" height="14" rx="2" fill="#1E293B"/>
+    <text x="14" y="63" font-family="ui-monospace, Consolas, monospace" font-size="6.5" fill="#2DD4BF">Chai   60</text>
+    <rect x="11" y="75" width="52" height="18" rx="3" fill="#F2541B"/>
+    <text x="16" y="87" font-family="ui-monospace, Consolas, monospace" font-size="7" font-weight="700" fill="#FFF">TOTAL: 410</text>
+  </g>
+
+  <!-- Center: Title & Specs -->
+  <g transform="translate(154, 56)">
+    <text x="0" y="18" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="900" fill="#EAE3D2">Campus Cafe — Mobile UI &amp; Outage Design</text>
+    <text x="0" y="42" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#94A3B8">Expo Router FlatList ordering app paired with a 4-DB trade-off matrix.</text>
+    <text x="0" y="64" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#2DD4BF">Outage lesson: cache menus in Firestore, keep staff orders strict SQL.</text>
+
+    <g transform="translate(0, 78)" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+      <rect x="0" y="0" width="110" height="22" rx="4" fill="#18222B" stroke="#FFB000"/><text x="10" y="15" fill="#FFB000">React Native</text>
+      <rect x="118" y="0" width="104" height="22" rx="4" fill="#18222B" stroke="#FFB000"/><text x="128" y="15" fill="#EAE3D2">Expo Router</text>
+      <rect x="230" y="0" width="106" height="22" rx="4" fill="#18222B" stroke="#2DD4BF"/><text x="240" y="15" fill="#2DD4BF">AsyncStorage</text>
+      <rect x="344" y="0" width="160" height="22" rx="4" fill="#18222B" stroke="#F2541B"/><text x="354" y="15" fill="#FDBA74">Supabase vs Firestore</text>
+    </g>
+  </g>
+
+  <!-- Right: Animated Data Routing Schematic -->
+  <g transform="translate(730, 48)">
+    <rect x="0" y="0" width="206" height="108" rx="6" fill="#0B1115" stroke="#334155"/>
+    <text x="12" y="18" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#64748B">1-HR OUTAGE ROUTING</text>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">
+      <rect x="12" y="28" width="84" height="20" rx="3" fill="#14532D"/><text x="18" y="41" fill="#C4F135">CART: LOCAL</text>
+      <rect x="108" y="28" width="86" height="20" rx="3" fill="#134E4A"/><text x="114" y="41" fill="#2DD4BF">MENU: CACHE</text>
+      <rect x="12" y="60" width="182" height="22" rx="3" fill="#7C2D12"/><text x="20" y="74" fill="#FED7AA">ORDERS: STRICT SQL ONLY</text>
+      <circle cx="182" cy="96" r="3" fill="#C4F135">
+        <animate attributeName="cx" values="18;188;18" dur="3.5s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="18" y1="96" x2="188" y2="96" stroke="#334155" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

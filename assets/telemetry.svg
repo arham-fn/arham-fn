@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 265" width="100%" role="img" aria-label="Live GitHub Telemetry for arham-fn">
+  <defs>
+    <clipPath id="barClip"><rect x="0" y="0" width="410" height="14" rx="4"/></clipPath>
+  </defs>
+
+  <rect x="6" y="6" width="988" height="253" rx="10" fill="#101418" stroke="#2DD4BF" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="6" y="6" width="988" height="30" rx="10" fill="#162229"/>
+  <rect x="6" y="22" width="988" height="14" fill="#162229"/>
+
+  <circle cx="24" cy="21" r="4.5" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="25" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="800" fill="#EAE3D2">TELEMETRY_PORT // LIVE GITHUB LOG FOR @arham-fn</text>
+  <text x="976" y="25" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#94A3B8">SYNCED 2026-12-10 16:26 UTC</text>
+
+  <!-- LEFT COLUMN: Repo Snapshot & Language Byte Distribution -->
+  <g transform="translate(26, 54)">
+    <rect x="0" y="0" width="446" height="186" rx="7" fill="#141B22" stroke="#334155"/>
+    <text x="16" y="24" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#FFB000">PUBLIC_REPOS_BYTE_MAP</text>
+
+    <!-- Summary Pills -->
+    <g transform="translate(16, 36)" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+      <rect x="0" y="0" width="112" height="26" rx="4" fill="#0D1117" stroke="#2DD4BF" stroke-opacity="0.4"/>
+      <text x="10" y="17" fill="#94A3B8">REPOS: <tspan fill="#2DD4BF" font-weight="700">4</tspan></text>
+
+      <rect x="120" y="0" width="144" height="26" rx="4" fill="#0D1117" stroke="#FFB000" stroke-opacity="0.4"/>
+      <text x="130" y="17" fill="#94A3B8">SINCE: <tspan fill="#FFB000" font-weight="700">2026-09-08</tspan></text>
+
+      <rect x="272" y="0" width="142" height="26" rx="4" fill="#0D1117" stroke="#F2541B" stroke-opacity="0.4"/>
+      <text x="282" y="17" fill="#94A3B8">LAST: <tspan fill="#FDBA74" font-weight="700">campuscafe</tspan></text>
+    </g>
+
+    <!-- Stacked Language Bar -->
+    <g transform="translate(16, 78)" clip-path="url(#barClip)">
+      <rect x="0" y="0" width="410" height="14" fill="#1E293B"/>
+      <rect x="0.0" y="0" width="363.2" height="14" fill="#2DD4BF"/><rect x="363.2" y="0" width="25.6" height="14" fill="#F2541B"/><rect x="388.8" y="0" width="20.9" height="14" fill="#FFB000"/><rect x="409.7" y="0" width="0.3" height="14" fill="#FB923C"/>
+    </g>
+
+    <!-- Language Legend -->
+    <g transform="translate(16, 108)">
+      <g transform="translate(0, 0)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#2DD4BF"/><text x="16" y="11" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#EAE3D2">TypeScript <tspan fill="#94A3B8">88.6%</tspan></text></g><g transform="translate(205, 0)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#F2541B"/><text x="16" y="11" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#EAE3D2">CSS <tspan fill="#94A3B8">6.2%</tspan></text></g><g transform="translate(0, 22)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#FFB000"/><text x="16" y="11" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#EAE3D2">JavaScript <tspan fill="#94A3B8">5.1%</tspan></text></g><g transform="translate(205, 22)"><rect x="0" y="2" width="10" height="10" rx="2" fill="#FB923C"/><text x="16" y="11" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#EAE3D2">HTML <tspan fill="#94A3B8">0.1%</tspan></text></g>
+    </g>
+
+    <text x="16" y="172" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#64748B">Measured from real repository byte counts (not vanity badges).</text>
+  </g>
+
+  <!-- RIGHT COLUMN: Recent Real Commits -->
+  <g transform="translate(496, 54)">
+    <rect x="0" y="0" width="478" height="186" rx="7" fill="#141B22" stroke="#334155"/>
+    <text x="16" y="24" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#2DD4BF">RECENT_COMMIT_STREAM (PUBLIC)</text>
+
+    <g transform="translate(16, 40)">
+      <g transform="translate(0, 0)"><rect x="0" y="0" width="446" height="25" rx="4" fill="#0D1117" stroke="#1E293B"/><text x="8" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FFB000">2026-12-10</text><text x="84" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2DD4BF">arham-fn</text><text x="192" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#CBD5E1">Add GitHub Actions workflow for co…</text></g><g transform="translate(0, 32)"><rect x="0" y="0" width="446" height="25" rx="4" fill="#0D1117" stroke="#1E293B"/><text x="8" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FFB000">2026-12-10</text><text x="84" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2DD4BF">campuscafe</text><text x="192" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#CBD5E1">Revise README for Campus Cafe app</text></g><g transform="translate(0, 64)"><rect x="0" y="0" width="446" height="25" rx="4" fill="#0D1117" stroke="#1E293B"/><text x="8" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FFB000">2026-12-06</text><text x="84" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2DD4BF">campuscafe</text><text x="192" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#CBD5E1">Q5: database decisions</text></g><g transform="translate(0, 96)"><rect x="0" y="0" width="446" height="25" rx="4" fill="#0D1117" stroke="#1E293B"/><text x="8" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#FFB000">2026-12-06</text><text x="84" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2DD4BF">campuscafe</text><text x="192" y="16" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#CBD5E1">Q4: database comparison table</text></g>
+    </g>
+
+    <text x="16" y="174" font-family="ui-monospace, Consolas, monospace" font-size="9.5" fill="#64748B">Auto-refreshed every 12h via GitHub Actions.</text>
+  </g>
+</svg>
