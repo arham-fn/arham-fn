@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70">
+  <defs><clipPath id="c"><rect width="1000" height="70" rx="12"/></clipPath>
+  <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0b0820"/><stop offset="0.08" stop-color="#0b0820" stop-opacity="0"/><stop offset="0.92" stop-color="#0b0820" stop-opacity="0"/><stop offset="1" stop-color="#0b0820"/></linearGradient></defs>
+  <rect width="1000" height="70" rx="12" fill="#0b0820" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <g clip-path="url(#c)" font-family="'Courier New',monospace" font-size="22" font-weight="700" fill="#c4b5fd">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1100 0" dur="22s" repeatCount="indefinite"/>
+      <text y="44" x="20">React ◆ React Native ◆ Expo ◆ Node.js ◆ Express ◆ Supabase ◆ Python ◆ Claude API ◆ OpenAI API ◆ </text>
+      <text y="44" x="1120">React ◆ React Native ◆ Expo ◆ Node.js ◆ Express ◆ Supabase ◆ Python ◆ Claude API ◆ OpenAI API ◆ </text>
+    </g>
+    <rect width="1000" height="70" fill="url(#f)"/>
+  </g>
+</svg>
